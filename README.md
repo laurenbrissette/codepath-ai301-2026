@@ -1,16 +1,16 @@
-# Contribution [#]: [Issue Title]
+# Contribution [#]: Empty weights for MCQ
 
-**Contribution Number:** [1 / 2 / 3]  
-**Student:** [Your Name]  
-**Issue:** [GitHub issue link]  
-**Status:** [Phase I / Phase II / Phase III / Phase IV] [In Progress / Complete]
+**Contribution Number:** 1
+**Student:** Lauren Brissette
+**Issue:** https://github.com/TEAMMATES/teammates/issues/12547
+**Status:** Phase I 
 
 ---
 
 ## Why I Chose This Issue
 
-[1-2 paragraphs explaining why this issue interests you, how it matches your skills/learning goals, what you hope to learn]
-
+The tech stack is well suited to the experience that I have, as it is primarily built using Java, JavaScript, and TypeScript.  Although I have written a lot of Java in my coursework, and have worked as a Teaching Assistant for Java courses, I have not yet worked on a deployed app that uses it.  I am excited to explore a larger Java codebase and understand some of the tools and more use-case specific features that are unlocked in a web development context.
+ 
 ---
 
 ## Understanding the Issue
