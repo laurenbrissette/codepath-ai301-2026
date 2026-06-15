@@ -69,6 +69,11 @@ No changes needed for reproduction beyond developer setup and steps described ab
 
 - **Screenshots/logs:** [If applicable]
 
+<img width="1070" height="723" alt="Screenshot 2026-06-15 at 2 38 58 PM" src="https://github.com/user-attachments/assets/085af218-2d05-44e7-97e8-27921f2ee603" />
+
+
+<img width="1066" height="691" alt="Screenshot 2026-06-15 at 2 36 40 PM" src="https://github.com/user-attachments/assets/6b9af89b-43c8-4e3f-bc18-f1a989ed8bcd" />
+
 - **My findings:** 
 Question weights may be "0" without error.  Question weights may not be empty. If any question weight is empty, the error is "The server encountered an error when processing your request". 
 
