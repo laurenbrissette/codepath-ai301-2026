@@ -39,17 +39,40 @@ The tech stack is well suited to the experience that I have, as it is primarily 
 
 [Notes on setting up your local development environment - challenges you faced, how you solved them]
 
+Set up was very smooth for this project, mainly thanks to the well organized and updated developer setup docs: https://teammates.github.io/teammates/getting-started.html 
+
+It was also helpful that I had many of the technologies and packages downloaded already, and familiarity with the setup commands and what they were doing.  Even without this background knowledge, I think the process would have been manageable.
+
 ### Steps to Reproduce
 
-1. [Step 1]
-2. [Step 2]
-3. [Observed result]
+1. Click "Login" in the top righthand corner of the home page
+2. Select "Instructor Login" from the triggered dropdown
+3. Login using your instructor credentials
+4. Navigate to the "Sessions" tab 
+5. Navigate to an existing session using "Edit"
+6. Scroll to the bottom of the page and press "Add a new question"
+7. Select either "Multiple choice (single answer) question" 
+8. Fill out the question description and two options
+9. Check "Options are weighted"
+10. Make one of the weights for an answer empty (not 0)
+11. Press "Save Question" in the bottom
+12. Observe a red pop up saying "The server encountered an error when processing your request"
+13. Make both weights numeric (non blank) and observe the question is now able to save.
+
+Note this behavior is observed for both "single answer" and "multiple answer" multiple choice questions.
 
 ### Reproduction Evidence
 
-- **Commit showing reproduction:** [Link to commit in your fork]
+- **Commit showing reproduction:** [\[Link to commit in your fork\]](https://github.com/laurenbrissette/teammates/tree/fix-issue-12547) 
+
+No changes needed for reproduction beyond developer setup and steps described above.
+
 - **Screenshots/logs:** [If applicable]
-- **My findings:** [What you discovered during reproduction]
+
+- **My findings:** 
+Question weights may be "0" without error.  Question weights may not be empty. If any question weight is empty, the error is "The server encountered an error when processing your request". 
+
+Not all questions are required to be weighted, but if a question is weighted it is enforced that all options have weights.
 
 ---
 
