@@ -80,7 +80,7 @@ Not all questions are required to be weighted, but if a question is weighted it 
 
 ### Analysis
 
-[Your analysis of the root cause - what's causing the issue?]
+This is an intentional feature in the current implementation.  In part, this is because averages are calculated from weighted multiple choice questions.  However, there has been a consensus in discussions that there is a benefit to extending the functionality.
 
 ### Proposed Solution
 
@@ -88,22 +88,24 @@ Not all questions are required to be weighted, but if a question is weighted it 
 
 ### Implementation Plan
 
-Using UMPIRE framework (adapted):
+Using UMPIRE framework (adapted): 
 
-**Understand:** [Restate the problem]
+**Understand:** Allow weighted multiple choice (single and multi) to have options without weights.  Adjust average calculations to accommodate this 
 
-**Match:** [What similar patterns/solutions exist in the codebase?]
+**Match:** [\[Rubric Question Statistics: Handle empty weights\]](https://github.com/TEAMMATES/teammates/pull/12545)
 
 **Plan:** [Step-by-step implementation plan]
 1. [Modify file X to do Y]
 2. [Add function Z]
 3. [Update tests]
 
-**Implement:** [Link to your branch/commits as you work]
+**Implement:** https://github.com/laurenbrissette/teammates 
 
 **Review:** [Self-review checklist - does it follow the project's contribution guidelines?]
 
-**Evaluate:** [How will you verify it works?]
+**Evaluate:** 
+- Follow the reproduction steps above
+- For all combinations of single/multi, existing/new, all weights/partial weights/no weights, confirm questions and surveys can be created and saved
 
 ---
 
